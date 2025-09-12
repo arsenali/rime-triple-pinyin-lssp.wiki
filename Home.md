@@ -2,10 +2,39 @@ Welcome to the rime-triple-pinyin-lssp wiki!
 
 # 安装说明
 
-本方案主要用于手机打字，可挂接在安卓系统中文输入法和苹果手机仓输入法，也可挂接在在windows系统小狼毫输入法中，安装方法是：
+本方案主要用于手机打字，可挂接在安卓系统中文输入法和苹果手机仓输入法，也可挂接在windows系统小狼毫输入法中，安装方法是：
 
-[安卓版](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki/安卓版)
+[安卓版和windows版](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki/安卓版和windows版)
 
 [苹果版](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki/苹果版)
 
-windows版
+
+# 去重原理
+
+本方案准确且高效的关键在于通过三拼组合消除重复音节，任意三码组合会生成唯一的一个带调拼音音节，比普通的26键方案更准确，去重原理是：
+
+##  声母去重原理
+
+通过前两码声韵组合，在第2码消除第1码的共键声母，规则包括：
+1. g/j, k/q, h/x：  
+   因为gkh只和1、3类韵母相拼，jqx只和2、4类韵母相拼，所以共键声母被自然区分，  
+   例如只有ga而没有ja，所以g/j+a=ga，只有ji而没有gi，所以g/j+i=ji；
+2. “零声母/y/w”：  
+   因为零声母只和第1类韵母相拼，声母y只和第2、4类韵母相拼，声母w只和第3类韵母相拼，所以三个声母被自然区分，  
+   例如“零/y/w”+a=´a, “零/y/w”+ia=ya, “零/y/w”+ua=wa, “零/y/w”+ue=yue。  
+   注：声母y、w也是零声母的一种形式，例如ya=´ia, wa=´ua, yue=´ue。
+3. zh/z, ch/c, sh/s, r/f：  
+   由于这8个声母后面都只跟第1、3类韵母而不跟第2、4类韵母，例如只有zhan、zan而没有zhian、zian，只有zhuan、zuan而没有zhüan、züan，所以把zh,ch,sh,r所跟韵母放在第1、3行，把z,c,s,f所跟韵母放在第2、4行。  
+   注：7个整体认读音节“zhi,chi,shi,ri,zi,ci,si”的韵母虽然写作i，但其实和单音节韵母i不同韵，因此归为第1类韵母，安排在第1、2行的第3键上。
+
+通过前两码组合，共键声母全部得以区分。
+
+
+##  韵母去重原理
+
+通过三拼组合，在第3码消除第2码的共键韵母，其原理是：
+以3x5键盘为例，第三码分布规律是：
+1. 韵母去重：第二码中的三个共键韵母按照韵尾的不同分布在1-3行上；
+2. 声调：用1-5列分别输入1-4声和轻声。
+
+
