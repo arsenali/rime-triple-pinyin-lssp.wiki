@@ -10,7 +10,9 @@ symbols.yaml
 本方案所依赖的terra_pinyin、luna_pinyin、stroke等方案文件和词库在windows平台小狼毫输入法中均已内置，无需再复制到小狼毫用户文件夹中。
 
 中文输入法默认可记住上屏码形式，无需另外设置，小狼毫中若要记住上屏码形式需要进行以下操作：
+
 在Rime用户文件夹下的default.custom.yaml文件的patch段下面添加以下内容：
+```shell
   switcher/save_options/+:
     - lssp_quanpin
     - lssp_ddpy
@@ -32,3 +34,4 @@ symbols.yaml
     - lishi26_zhuyin
     - lishi26_guoluo
     - lishi26_translator
+```
