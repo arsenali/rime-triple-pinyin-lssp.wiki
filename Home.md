@@ -40,7 +40,7 @@ Welcome to the rime-triple-pinyin-lssp wiki!
 <br>
 
 ---
-##  五类汉字编码
+#  五类汉字编码
 
 本方案可一对一转换带调汉语音节，因此可输出五类汉字编码：
 
@@ -69,9 +69,9 @@ Welcome to the rime-triple-pinyin-lssp wiki!
 <br>
 
 ---
-##  主题（皮肤）
+#  主题（皮肤）
 
-### 安卓版：
+## 安卓版：
 
 本方案提供了多种形式的主题（皮肤），配合以多种配色，以满足个性化使用，举例：
 
@@ -153,7 +153,7 @@ Welcome to the rime-triple-pinyin-lssp wiki!
   </p></i>
 </div>
 
-### 苹果版：
+## 苹果版：
 
 苹果版仓输入法为每种布局暂时只提供了一个专用皮肤：
 
