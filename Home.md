@@ -37,4 +37,150 @@ Welcome to the rime-triple-pinyin-lssp wiki!
 1. 韵母去重：第二码中的三个共键韵母按照韵尾的不同分布在1-3行上；
 2. 声调：用1-5列分别输入1-4声和轻声。
 
+<br>
+
+---
+##  五类汉字编码
+
+本方案可一对一转换带调汉语音节，因此可输出五类汉字编码：
+
+ - 原始输入码（即输入的内容）  
+![yuanma](https://github.com/user-attachments/assets/5ad5358e-76cd-4a81-a2d6-e330d7b6043b)
+
+ - 全拼（无声调拼音）  
+   quan pin(wu sheng diao pin yin)
+![quanpin](https://github.com/user-attachments/assets/fc652572-63a4-4ea0-9d47-25808a82fb27)
+
+ - 带调拼音  
+   dài diào pīn yīn
+![pinyin](https://github.com/user-attachments/assets/4259dda2-5422-44c2-89dd-ae79f0087595)
+
+ - 汉语注音符号  
+   ㄏㄢˋ ㄩˇ ㄓㄨˋ ㄧㄣˉ ㄈㄨˊ ㄏㄠˋ
+![zhuyin](https://github.com/user-attachments/assets/042446cf-3c04-48c1-b324-8b50a14fe453)
+
+ - 国语罗马字  
+   gwo yeu luo maa zyh (Gwoyeu Romatzyh)
+![guoluo](https://github.com/user-attachments/assets/866482a8-238b-44d3-8f28-cd77cc53e390)
+
+
+点击Enter键输入汉字编码，在菜单栏中切换编码形式。
+
+<br>
+
+---
+##  主题（皮肤）
+
+### 安卓版：
+
+本方案提供了多种形式的主题（皮肤），配合以多种配色，以满足个性化使用，举例：
+
+<div align="normal">
+  <img src="https://github.com/user-attachments/assets/8c7effc2-442e-44ca-a561-55d80e99bc27" 
+       alt="4x4键盘布局" 
+       width="50%"
+       style="border: 1px solid #eee; 
+              border-radius: 12px;
+              box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+              margin: 20px 0;">
+ <i> <p style="color: #666; font-style: italic; margin-top: 12px;">
+    △主题：金墨年华 配色：小鹤 作者：咖啡
+  </p></i>
+</div>
+
+<div align="normal">
+  <img src="https://github.com/user-attachments/assets/6d34196d-8b5c-4d4a-9864-4dfba98e5024" 
+       alt="4x4键盘布局" 
+       width="50%"
+       style="border: 1px solid #eee; 
+              border-radius: 12px;
+              box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+              margin: 20px 0;">
+ <i> <p style="color: #666; font-style: italic; margin-top: 12px;">
+    △主题：磐石 配色：IOS 作者：青铜
+  </p></i>
+</div>
+
+<div align="normal">
+  <img src="https://github.com/user-attachments/assets/adc64583-c076-4f6e-8dc6-165d471f24f1" 
+       alt="4x4键盘布局" 
+       width="50%"
+       style="border: 1px solid #eee; 
+              border-radius: 12px;
+              box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+              margin: 20px 0;">
+ <i> <p style="color: #666; font-style: italic; margin-top: 12px;">
+    △主题：光明·黑暗 配色：明图 作者：小先生
+  </p></i>
+</div>
+
+<div align="normal">
+  <img src="https://github.com/user-attachments/assets/1ae119d3-bd28-445d-a8b0-b3852ae8e374" 
+       alt="4x4键盘布局" 
+       width="50%"
+       style="border: 1px solid #eee; 
+              border-radius: 12px;
+              box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+              margin: 20px 0;">
+ <i> <p style="color: #666; font-style: italic; margin-top: 12px;">
+    △主题：windows xp-机械风 配色：xp机械风 作者：小先生
+  </p></i>
+</div>
+
+<div align="normal">
+  <img src="https://github.com/user-attachments/assets/d62e9a96-e5a7-4d37-bc2f-c0a69d854e95" 
+       alt="4x4键盘布局" 
+       width="50%"
+       style="border: 1px solid #eee; 
+              border-radius: 12px;
+              box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+              margin: 20px 0;">
+ <i> <p style="color: #666; font-style: italic; margin-top: 12px;">
+    △主题：𝐒𝐢𝐥𝐯𝐞𝐫 𝐁𝐮𝐥𝐥𝐞𝐭 𝟐𝟎𝟐𝟏 𝐄𝐯𝐨𝐥𝐮𝐭𝐢𝐨𝐧 配色：桃之夭夭 作者：酷安@M_Stone
+  </p></i>
+</div>
+
+<div align="normal">
+  <img src="https://github.com/user-attachments/assets/979aeaf2-0700-42b3-87e3-44dd02dda7db" 
+       alt="4x4键盘布局" 
+       width="50%"
+       style="border: 1px solid #eee; 
+              border-radius: 12px;
+              box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+              margin: 20px 0;">
+ <i> <p style="color: #666; font-style: italic; margin-top: 12px;">
+    △主题：阿米洛-鸳鸯比翼 配色：猛男色 作者：小先生
+  </p></i>
+</div>
+
+### 苹果版：
+
+苹果版仓输入法为每种布局暂时只提供了一个专用皮肤：
+
+<div align="normal">
+  <img src="https://github.com/user-attachments/assets/3e8fd4c6-07fc-44b1-a852-85bfa35c28be" 
+       alt="4x4键盘布局" 
+       width="50%"
+       style="border: 1px solid #eee; 
+              border-radius: 12px;
+              box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+              margin: 20px 0;">
+ <i> <p style="color: #666; font-style: italic; margin-top: 12px;">
+    △皮肤：李氏三拼4x4键盘a 浅色
+  </p></i>
+</div>
+
+<div align="normal">
+  <img src="https://github.com/user-attachments/assets/09c30cdc-7f67-41ac-8d58-4b04ae5bf4f8" 
+       alt="4x4键盘布局" 
+       width="50%"
+       style="border: 1px solid #eee; 
+              border-radius: 12px;
+              box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+              margin: 20px 0;">
+ <i> <p style="color: #666; font-style: italic; margin-top: 12px;">
+    △皮肤：李氏三拼4x4键盘a 深色
+  </p></i>
+</div>
+
 
