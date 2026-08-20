@@ -1,12 +1,7 @@
 
 # 安装说明
 
-本方案主要用于手机打字，可挂接在安卓系统中文输入法和苹果手机仓输入法，也可挂接在windows系统小狼毫输入法中，安装方法是：
-
-[安卓版和windows版](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki/安卓版和windows版)
-
-[苹果版](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki/苹果版)
-
+本方案主要用于手机打字，可挂接在安卓系统中文输入法和苹果手机仓输入法，也可挂接在windows系统小狼毫输入法中，安装请看【[安装方法](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki/安装方法)】部分。
 
 # 去重原理
 
